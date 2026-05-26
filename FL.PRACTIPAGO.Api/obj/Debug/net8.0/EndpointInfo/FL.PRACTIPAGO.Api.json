@@ -1,0 +1,278 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "API de Pagos",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/Pagos/cliente/{IdServicio}/{tipoDoc}/{dni}": {
+      "get": {
+        "tags": [
+          "Pagos"
+        ],
+        "parameters": [
+          {
+            "name": "IdServicio",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "tipoDoc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "dni",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClienteResponseDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/api/Pagos/cliente/{dni}/contrato/{numeroContrato}": {
+      "get": {
+        "tags": [
+          "Pagos"
+        ],
+        "parameters": [
+          {
+            "name": "dni",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "numeroContrato",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ContratoResponseDto"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ClienteResponseDto": {
+        "type": "object",
+        "properties": {
+          "responseCode": {
+            "type": "string",
+            "nullable": true
+          },
+          "responseDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "customerName": {
+            "type": "string",
+            "nullable": true
+          },
+          "concept": {
+            "type": "string",
+            "nullable": true
+          },
+          "quota": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "currency": {
+            "type": "string",
+            "nullable": true
+          },
+          "amountDue": {
+            "type": "number",
+            "format": "double"
+          },
+          "amount": {
+            "type": "number",
+            "format": "double"
+          },
+          "dueDate": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "paymentReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "Contratos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ContratoResponseDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ContratoResponseDto": {
+        "type": "object",
+        "properties": {
+          "NumeroContrato": {
+            "type": "string",
+            "nullable": true
+          },
+          "PrecioLote": {
+            "type": "number",
+            "format": "double"
+          },
+          "CuotasPagadas": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "CuotasPendientes": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TotalDeuda": {
+            "type": "number",
+            "format": "double"
+          },
+          "TotalMultas": {
+            "type": "number",
+            "format": "double"
+          },
+          "Cuotas": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CuotaResponseDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CuotaResponseDto": {
+        "type": "object",
+        "properties": {
+          "IdCuota": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "NumeroCuota": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "Monto": {
+            "type": "number",
+            "format": "double"
+          },
+          "FechaVencimiento": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "Pagada": {
+            "type": "boolean"
+          },
+          "FechaPago": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "MontoMulta": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "SaldoPendiente": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": { }
+      }
+    }
+  }
+}
