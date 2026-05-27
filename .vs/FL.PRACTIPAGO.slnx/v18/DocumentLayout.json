@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F9C49E1F-6272-403E-B7B2-9D3E1BB04A41}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\repositories\\pagorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9C49E1F-6272-403E-B7B2-9D3E1BB04A41}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\repositories\\pagorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\controllers\\pagoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\controllers\\pagoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F9C49E1F-6272-403E-B7B2-9D3E1BB04A41}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\dtos\\clienteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9C49E1F-6272-403E-B7B2-9D3E1BB04A41}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\dtos\\clienteresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F9C49E1F-6272-403E-B7B2-9D3E1BB04A41}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\services\\pagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F9C49E1F-6272-403E-B7B2-9D3E1BB04A41}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\services\\pagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\services\\pagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\services\\pagoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|d:\\freddy\\fl\\proyectos\\fl.practipago\\fl.practipago.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{851C3A67-5766-0486-B6FB-09D756C7D435}|FL.PRACTIPAGO.Api\\FL.PRACTIPAGO.Api.csproj|solutionrelative:fl.practipago.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +26,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PagosController.cs",
+              "DocumentMoniker": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\Controllers\\PagosController.cs",
+              "RelativeDocumentMoniker": "FL.PRACTIPAGO.Api\\Controllers\\PagosController.cs",
+              "ToolTip": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\Controllers\\PagosController.cs",
+              "RelativeToolTip": "FL.PRACTIPAGO.Api\\Controllers\\PagosController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T14:04:29.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FL.PRACTIPAGO.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FL.PRACTIPAGO.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwFAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T22:54:38.43Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -32,35 +62,22 @@
               "RelativeDocumentMoniker": "FL.PRACTIPAGO.Api\\services\\PagoService.cs",
               "ToolTip": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\services\\PagoService.cs",
               "RelativeToolTip": "FL.PRACTIPAGO.Api\\services\\PagoService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T21:43:01.112Z",
+              "WhenOpened": "2026-05-26T22:21:09.858Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "ClienteResponseDto.cs",
-              "DocumentMoniker": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\DTOs\\ClienteResponseDto.cs",
-              "RelativeDocumentMoniker": "FL.PRACTIPAGO.Api\\DTOs\\ClienteResponseDto.cs",
-              "ToolTip": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\DTOs\\ClienteResponseDto.cs",
-              "RelativeToolTip": "FL.PRACTIPAGO.Api\\DTOs\\ClienteResponseDto.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAgwA0AAAAVAAAAAAAAAA==",
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FL.PRACTIPAGO.Api\\services\\AuthService.cs",
+              "ToolTip": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\services\\AuthService.cs",
+              "RelativeToolTip": "FL.PRACTIPAGO.Api\\services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAABFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T20:34:12.524Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PagoRepository.cs",
-              "DocumentMoniker": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\Repositories\\PagoRepository.cs",
-              "RelativeDocumentMoniker": "FL.PRACTIPAGO.Api\\Repositories\\PagoRepository.cs",
-              "ToolTip": "D:\\FREDDY\\FL\\PROYECTOS\\FL.PRACTIPAGO\\FL.PRACTIPAGO.Api\\Repositories\\PagoRepository.cs",
-              "RelativeToolTip": "FL.PRACTIPAGO.Api\\Repositories\\PagoRepository.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAIAwwBIAAAByAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-26T19:49:32.253Z",
+              "WhenOpened": "2026-05-26T22:08:30.068Z",
               "EditorCaption": ""
             }
           ]

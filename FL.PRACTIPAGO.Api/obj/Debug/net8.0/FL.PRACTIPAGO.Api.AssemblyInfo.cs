@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FL.PRACTIPAGO.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2f0bec6f52bf4c1394f2e74def3dc451a059735a")]
 [assembly: System.Reflection.AssemblyProductAttribute("FL.PRACTIPAGO.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FL.PRACTIPAGO.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

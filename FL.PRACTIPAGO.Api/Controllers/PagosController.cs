@@ -1,4 +1,5 @@
-﻿using FL.PRACTIPAGO.Api.DTOs;
+﻿using FL.PRACTIPAGO.Api.Attributes;
+using FL.PRACTIPAGO.Api.DTOs;
 using FL.PRACTIPAGO.Api.services;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -9,7 +10,7 @@ namespace FL.PRACTIPAGO.Api.Controllers
     [ApiController]
     [Route("api/[controller]")]
     [Produces("application/json")]
-
+    
     public class PagosController : Controller
     {
         private readonly PagoService _pagoService;
@@ -21,6 +22,7 @@ namespace FL.PRACTIPAGO.Api.Controllers
         }
 
         [HttpGet("cliente/{IdServicio}/{tipoDoc}/{dni}")]
+        [Authorize]
         [ProducesResponseType(typeof(ClienteResponseDto), 200)]
         [ProducesResponseType(404)]
         [ProducesResponseType(500)]

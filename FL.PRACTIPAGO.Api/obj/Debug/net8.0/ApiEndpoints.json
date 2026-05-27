@@ -1,5 +1,31 @@
 [
   {
+    "ContainingType": "FL.PRACTIPAGO.Api.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FL.PRACTIPAGO.Api.Models.Auth.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FL.PRACTIPAGO.Api.Controllers.AuthController",
+    "Method": "Logout",
+    "RelativePath": "api/Auth/logout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "FL.PRACTIPAGO.Api.Controllers.PagosController",
     "Method": "ConsultarPorDniYContrato",
     "RelativePath": "api/Pagos/cliente/{dni}/contrato/{numeroContrato}",

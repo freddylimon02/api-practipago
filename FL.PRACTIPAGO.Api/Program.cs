@@ -1,21 +1,45 @@
 using FL.PRACTIPAGO.Api.Data;
+using FL.PRACTIPAGO.Api.Middleware;
 using FL.PRACTIPAGO.Api.Repositories;
 using FL.PRACTIPAGO.Api.services;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.OpenApi.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// agregar los servicios.
 
 builder.Services.AddControllers().AddJsonOptions(options =>
 {
     options.JsonSerializerOptions.PropertyNamingPolicy = null;
 });
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+// 
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
     {
         c.SwaggerDoc("v1", new() { Title = "API de Pagos", Version = "v1" });
+        c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
+        {
+            Description = "JWT Authorization header usando Bearer. Ejemplo: \"Bearer {token}\"",
+            Name = "Authorization",
+            In = ParameterLocation.Header,
+            Type = SecuritySchemeType.ApiKey,
+            Scheme = "Bearer"
+        });
+        c.AddSecurityRequirement(new OpenApiSecurityRequirement
+        {
+            {
+                new OpenApiSecurityScheme
+                {
+                    Reference = new OpenApiReference
+                    {
+                        Type =ReferenceType.SecurityScheme,
+                        Id="Bearer"
+                    }
+                },
+                new string[]{}
+            }
+        });
     });
 // Configurar DbContext
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
@@ -24,6 +48,7 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
         sqlOptions => sqlOptions.CommandTimeout(60) // Timeout para SPs complejos
     ));
 // Registrar dependencias
+builder.Services.AddScoped<AuthService>();
 builder.Services.AddScoped<PagoRepository>();
 builder.Services.AddScoped<PagoService>();
 // Configurar CORS
@@ -49,7 +74,9 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 app.UseCors("AllowAll");
-
+// Agregar middleware JWT
+app.UseMiddleware<JwtMiddleware>();
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
